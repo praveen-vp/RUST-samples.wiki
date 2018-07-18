@@ -5,10 +5,10 @@ Create a project with cargo :
 
 cargo new hello_cargo --bin
 
-hello_cargo
-|-- Cargo.toml
-`-- src
-    `-- main.rs
+   -hello_cargo
+    |-- Cargo.toml
+    `- src
+        `--main.rs
 
 1. We can build a project using cargo build or cargo check.
 2. We can build and run a project in one step using cargo run.
@@ -20,6 +20,7 @@ When your project is finally ready for release, you can use **cargo build --rele
 
 There are two different profiles: 
     one for development when you want to rebuild quickly and often, 
-    and another for building the final program you’ll give to a user that won’t be rebuilt repeatedly and that will run as fast as possible. 
+    and another for building the final program you’ll give to a user 
+      that won’t be rebuilt repeatedly and that will run as fast as possible. 
 
 If you’re benchmarking your code’s running time, be sure to run cargo build --release and benchmark with the executable in target/release.
